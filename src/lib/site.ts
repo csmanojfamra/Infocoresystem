@@ -7,7 +7,7 @@ export const site = {
     "Cloud-based SaaS software for credit co-operative societies: member & share management, savings, FD, RD, daily deposits, loans, gold loans, accounting, MIS and compliance reports — with a mobile collection app for field agents.",
   metaDescription:
     "Cloud credit co-operative society software: deposits, loans, gold loan, daily collection app, accounting & compliance reports. Book a free demo.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.infotechcoresystem.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://infotechcoresystem.in",
   phone: "+91 84865 72188",
   phoneHref: "tel:+918486572188",
   landline: "03672 357262",

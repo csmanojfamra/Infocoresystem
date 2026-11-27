@@ -13,7 +13,7 @@ export function DashboardMock() {
         <span className="h-2.5 w-2.5 rounded-full bg-amber-300" />
         <span className="h-2.5 w-2.5 rounded-full bg-emerald-300" />
         <span className="ml-3 truncate rounded-md bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500">
-          app.infotechcoresystem.com/dashboard
+          app.infotechcoresystem.in/dashboard
         </span>
       </div>
 
