@@ -8,12 +8,20 @@ export const site = {
   metaDescription:
     "Cloud credit co-operative society software: deposits, loans, gold loan, daily collection app, accounting & compliance reports. Book a free demo.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.infotechcoresystem.com",
-  // TODO: replace with real contact details before going live
-  phone: "+91 00000 00000",
-  phoneHref: "tel:+910000000000",
-  whatsapp: "910000000000",
-  email: "sales@infotechcoresystem.com",
-  address: "India",
+  phone: "+91 84865 72188",
+  phoneHref: "tel:+918486572188",
+  landline: "03672 357262",
+  landlineHref: "tel:+913672357262",
+  whatsapp: "918486572188",
+  email: "sabbiruddinahmed1@gmail.com",
+  address: {
+    street: "A T Road, Haiborgaon, Near Allahabad Bank",
+    locality: "Haiborgaon, Nagaon",
+    region: "Assam",
+    postalCode: "782002",
+    country: "IN",
+  },
+  addressText: "A T Road, Haiborgaon, Near Allahabad Bank, Haiborgaon, Nagaon – 782002, Assam",
   locale: "en_IN",
 };
 

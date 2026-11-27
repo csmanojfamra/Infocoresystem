@@ -14,12 +14,18 @@ export function Footer() {
             Cloud core banking software for credit co-operative societies — deposits, loans, gold loan, agent app,
             accounting and compliance in one secure platform.
           </p>
-          <ul className="mt-5 space-y-1.5 text-sm">
+          <ul className="mt-5 space-y-1.5 break-words text-sm">
             <li>
               <a href={site.phoneHref} className="hover:text-white">{site.phone}</a>
             </li>
             <li>
+              <a href={site.landlineHref} className="hover:text-white">{site.landline}</a>
+            </li>
+            <li>
               <a href={`mailto:${site.email}`} className="hover:text-white">{site.email}</a>
+            </li>
+            <li>
+              <address className="not-italic leading-relaxed">{site.addressText}</address>
             </li>
           </ul>
         </div>

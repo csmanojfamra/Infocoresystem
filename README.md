@@ -14,7 +14,7 @@ npm run build && npm start
 
 ## Before going live
 
-1. **Contact details**: edit `src/lib/site.ts` (phone, WhatsApp, email). They are placeholders now.
+1. **Contact details** live in `src/lib/site.ts` (phone, landline, WhatsApp, email, address).
 2. **Domain**: set `NEXT_PUBLIC_SITE_URL=https://your-domain` so canonicals, sitemap, OG and JSON-LD use it.
 3. **Lead form** (optional): set `NEXT_PUBLIC_FORM_ENDPOINT` to a Formspree/Getform/API URL. Without it, the demo form opens WhatsApp with the enquiry pre-filled.
 4. **Pricing**: the plans in `src/lib/content.ts` are indicative. Confirm them before launch.

@@ -27,9 +27,11 @@ export default function ContactPage() {
           </div>
           <aside className="space-y-4 lg:col-span-2">
             {[
-              { icon: "call" as const, k: "Call us", v: site.phone, href: site.phoneHref },
+              { icon: "call" as const, k: "Mobile", v: site.phone, href: site.phoneHref },
+              { icon: "call" as const, k: "Office landline", v: site.landline, href: site.landlineHref },
               { icon: "message" as const, k: "WhatsApp", v: "Chat with our team", href: `https://wa.me/${site.whatsapp}` },
               { icon: "mail" as const, k: "Email", v: site.email, href: `mailto:${site.email}` },
+              { icon: "home" as const, k: "Office address", v: site.addressText },
               { icon: "clock" as const, k: "Support hours", v: "Mon–Sat, 9:30 AM – 6:30 PM IST" },
             ].map((c) => {
               const inner = (
